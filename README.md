@@ -36,4 +36,4 @@ Use the language name in the brackets (`[jsonc]`, `[javascript]`, `[gdscript]`).
 
 ## License
 
-**MyWay** is released under the [MIT License](LICENSE).
+**MyWay** is released under this [license](LICENSE).
