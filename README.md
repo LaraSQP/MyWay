@@ -1,0 +1,39 @@
+# MyWay
+
+MyWay is an opinionated code formatter with no options.
+
+It lays out your code in one fixed style: it indents, aligns and spaces, and it adds blank lines where the style calls for them.
+
+It never changes what your code does and you decide where lines wrap.
+
+## Languages
+
+- GDScript
+- JSON and JSONC
+- JavaScript
+
+Each language has its own style, described in the `*-rules.md` files in the `rules` folder.
+
+## What you can download
+
+### myway-core.exe
+
+A command-line formatter for Windows. It reads source from standard input and writes the formatted result to standard output.
+
+    myway-core -L=<language> < input > output
+
+`<language>` is one of the supported languages. `myway-core -V` prints the version, and running it with no arguments prints help. If the input is invalid, it reports the line and column and writes no output.
+
+### MyWay for vsCode (.vsix)
+
+A VS Code extension that formats files with `myway-core.exe`, so "Format Document" uses the MyWay style. Install it with Extensions > ... > Install from VSIX. The extension includes the formatter, or you can point it at your own copy in the settings.
+
+To make MyWay the default formatter for a language, add this to your settings:
+
+    "[json]": { "editor.defaultFormatter": "LaraSQP.myway-vscode" }
+
+Use the language name in the brackets (`[jsonc]`, `[javascript]`, `[gdscript]`).
+
+## License
+
+**MyWay** is released under the [MIT License](LICENSE).

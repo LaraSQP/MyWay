@@ -1,0 +1,17 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.vs/
+.idea/
+*.user
+..out/
+
+# Local files
+*.log
+*.tmp
+dist/
+sync.cmd
+sync.ps1
