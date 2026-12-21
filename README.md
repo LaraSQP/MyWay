@@ -28,7 +28,7 @@ A command-line formatter for Windows. It reads source from standard input and wr
 
 ### MyWay for vsCode (.vsix)
 
-A VS Code extension that formats files with `myway-core.exe`, so "Format Document" uses the MyWay style.
+A vsCode extension that formats files with `myway-core.exe`, so "Format Document" uses the MyWay style.
 
 Install it with `Extensions > ... > Install from VSIX`
 
