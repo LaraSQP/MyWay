@@ -11,6 +11,8 @@ It never changes what your code does and you decide where lines wrap.
 - GDScript
 - JSON and JSONC
 - JavaScript
+- HTML
+- CSS
 
 Each language has its own style, described in the `*-rules.md` files in the `rules` folder.
 
@@ -26,13 +28,20 @@ A command-line formatter for Windows. It reads source from standard input and wr
 
 ### MyWay for vsCode (.vsix)
 
-A VS Code extension that formats files with `myway-core.exe`, so "Format Document" uses the MyWay style. Install it with Extensions > ... > Install from VSIX. The extension includes the formatter, or you can point it at your own copy in the settings.
+A VS Code extension that formats files with `myway-core.exe`, so "Format Document" uses the MyWay style.
 
-To make MyWay the default formatter for a language, add this to your settings:
+Install it with `Extensions > ... > Install from VSIX`
 
-    "[json]": { "editor.defaultFormatter": "LaraSQP.myway-vscode" }
+The extension includes the formatter, or you can point it at your own copy in the settings.
 
-Use the language name in the brackets (`[jsonc]`, `[javascript]`, `[gdscript]`).
+To make MyWay the default formatter for a language, add one or several of the following to your settings:
+
+	"[gdscript]"   : { "editor.defaultFormatter": "LaraSQP.myway-vscode" },
+	"[jsonc]"      : { "editor.defaultFormatter": "LaraSQP.myway-vscode" },
+	"[json]"       : { "editor.defaultFormatter": "LaraSQP.myway-vscode" },
+	"[javascript]" : { "editor.defaultFormatter": "LaraSQP.myway-vscode" },
+	"[html]"       : { "editor.defaultFormatter": "LaraSQP.myway-vscode" },
+	"[css]"        : { "editor.defaultFormatter": "LaraSQP.myway-vscode" },
 
 ## License
 
