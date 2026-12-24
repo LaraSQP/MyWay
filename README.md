@@ -8,6 +8,7 @@ It never changes what your code does and you decide where lines wrap.
 
 ## Languages
 
+- PHP
 - GDScript
 - JSON and JSONC
 - JavaScript
@@ -32,10 +33,13 @@ A vsCode extension that formats files with `myway-core.exe`, so "Format Document
 
 Install it with `Extensions > ... > Install from VSIX`
 
-The extension includes the formatter, or you can point it at your own copy in the settings.
+The extension includes the formatter.
+
+To use your own copy instead, set `myway-core.exePath` in the settings to its full path.
 
 To make MyWay the default formatter for a language, add one or several of the following to your settings:
 
+	"[php]"        : { "editor.defaultFormatter": "LaraSQP.myway-vscode" },
 	"[gdscript]"   : { "editor.defaultFormatter": "LaraSQP.myway-vscode" },
 	"[jsonc]"      : { "editor.defaultFormatter": "LaraSQP.myway-vscode" },
 	"[json]"       : { "editor.defaultFormatter": "LaraSQP.myway-vscode" },
